@@ -24,7 +24,7 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 
 | Mod | Description | Game / Loader | Tech Stack | Links |
 | --- | ----------- | ------------- | ---------- | ----- |
-| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (1k+ Downloads) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
+| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (2k+ Downloads in 4months) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
 
 
 ### Web Apps  
@@ -55,7 +55,7 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 
 | Extension | Description | Tech Stack | Links |
 |----------|-------------|-----------|-------|
-| **Netflix AutoSkip** | Automatically skips intros & recaps on Netflix. Over 1k users. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/netflix-autoskip/ccneeceepbhmgaonnhcbhbmhfomnpnfh?authuser=0&hl=en) |
+| **Netflix AutoSkip** | Automatically skips intros & recaps on Netflix. Over 2k users. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/netflix-autoskip/ccneeceepbhmgaonnhcbhbmhfomnpnfh?authuser=0&hl=en) |
 | **Spotify Playlist Shuffler** | Shuffle your Spotify playlists perfectly using this handy Chrome extension. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/playlist-shuffler-perfect/ijblgikblehedakbkdpbjcjabomboaep?authuser=0&hl=en) |
 
 ---
