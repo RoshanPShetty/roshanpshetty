@@ -24,7 +24,7 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 
 | Mod | Description | Game / Loader | Tech Stack | Links |
 | --- | ----------- | ------------- | ---------- | ----- |
-| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (2k+ Downloads in 4months) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
+| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (7k+ Downloads) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
 
 
 ### Web Apps  
