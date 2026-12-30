@@ -24,7 +24,7 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 
 | Mod | Description | Game / Loader | Tech Stack | Links |
 | --- | ----------- | ------------- | ---------- | ----- |
-| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (7k+ Downloads) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
+| **Waypoint Book** | Client-side waypoint manager for saving and revisiting your favorite locations with clean commands and automatic persistence. (10k+ Downloads) | Minecraft 1.21.11 · Fabric | Java · Fabric API | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waypoint-book) |
 
 
 ### Web Apps  
@@ -55,8 +55,8 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 
 | Extension | Description | Tech Stack | Links |
 |----------|-------------|-----------|-------|
-| **Netflix AutoSkip** | Automatically skips intros & recaps on Netflix. Over 2k users. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/netflix-autoskip/ccneeceepbhmgaonnhcbhbmhfomnpnfh?authuser=0&hl=en) |
-| **Spotify Playlist Shuffler** | Shuffle your Spotify playlists perfectly using this handy Chrome extension. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/playlist-shuffler-perfect/ijblgikblehedakbkdpbjcjabomboaep?authuser=0&hl=en) |
+| **Netflix AutoSkip** | Automatically skips intros & recaps on Netflix. 2k+ DAU and 10k+ Downloads. | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/netflix-autoskip/ccneeceepbhmgaonnhcbhbmhfomnpnfh?authuser=0&hl=en) |
+| **Crunchyroll AutoSkip** | Automatically skips intros & recaps on Crunchyroll | <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind" height="30" /> | [Chrome Web Store](https://chromewebstore.google.com/detail/playlist-shuffler-perfect/ijblgikblehedakbkdpbjcjabomboaep?authuser=0&hl=en) |
 
 ---
 ## Skills & Tech Stack  
@@ -86,9 +86,9 @@ Computer Systems Engineer skilled in building web and mobile apps with React and
 </p>
 
 ---
-## [Portfolio](https://roshanpshetty.vercel.app/)  
+## [Portfolio](https://roshanpraveenshetty.vercel.app/)  
 <p align="center">
-  <a href="https://roshanpshetty.vercel.app/" target="_blank" rel="noopener noreferrer">
+  <a href="https://roshanpraveenshetty.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img src="src/lib/assets/landing.png" alt="Portfolio Preview" style="border-radius:8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
   </a>
 </p>
